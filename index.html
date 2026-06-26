@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Imran Hammad — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">&lt;IH /&gt;</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div id="scroll-progress"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#hero">&lt;IH /&gt;</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="toggler-icon"><span></span><span></span><span></span></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#github">GitHub</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <canvas id="particles-canvas"></canvas>
+    <div class="container hero-container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 hero-text" data-reveal>
+          <div class="hero-badge"><span class="badge-dot"></span> Available for Internships &amp; Freelance</div>
+          <h1 class="hero-name">Imran<br><span class="accent-text">Hammad</span></h1>
+          <p class="hero-role">
+            <span class="role-prefix">I'm a </span><span id="typed-text" class="typed-text"></span><span class="cursor-blink">|</span>
+          </p>
+          <p class="hero-bio">Computer Science student passionate about building elegant software — from Java desktop apps to responsive web experiences.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary-custom">View Projects <i class="bi bi-arrow-right-short"></i></a>
+            <a href="#contact" class="btn btn-ghost-custom">Contact Me</a>
+            <a href="https://github.com/CodeByHamad" target="_blank" class="btn btn-icon-custom"><i class="bi bi-github"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-6 d-flex justify-content-center hero-img-col" data-reveal data-delay="200">
+          <div class="hero-image-wrapper">
+            <div class="hero-img-ring"></div>
+            <div class="hero-img-ring ring-2"></div>
+            <img src="profile.jpg" alt="Imran Hammad" class="hero-profile-img" />
+            <div class="hero-img-badge">
+              <i class="bi bi-code-slash"></i>
+              <span>CS Student</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="accent-text">Me</span></h2>
+      </div>
+      <div class="row align-items-center g-5 mt-2">
+        <div class="col-lg-5" data-reveal>
+          <div class="about-img-wrapper">
+            <img src="profile.jpg" alt="Imran Hammad" class="about-profile-img" />
+            <div class="about-exp-card">
+              <div class="exp-number">3+</div>
+              <div class="exp-label">Projects<br>Completed</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7" data-reveal data-delay="150">
+          <p class="about-intro">I'm a <strong>Computer Science student</strong> with a genuine passion for software development. My journey started with Java, and it quickly expanded into web technologies and system-level programming with C++.</p>
+          <p class="about-body">I believe that clean, thoughtful code is the foundation of every great product. Whether I'm designing a database schema, building a Java Swing application, or crafting a pixel-perfect webpage — I approach every challenge with curiosity and precision.</p>
+          <p class="about-body">My goal is to grow into a <strong>professional software engineer</strong> who ships impactful, production-quality products. I'm actively seeking internships and freelance opportunities to sharpen my skills in real-world environments.</p>
+
+          <div class="row g-3 mt-3">
+            <div class="col-6">
+              <div class="about-info-card">
+                <i class="bi bi-mortarboard-fill"></i>
+                <div>
+                  <div class="info-label">Degree</div>
+                  <div class="info-value">Computer Science</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="about-info-card">
+                <i class="bi bi-geo-alt-fill"></i>
+                <div>
+                  <div class="info-label">Location</div>
+                  <div class="info-value">Pakistan</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="about-info-card">
+                <i class="bi bi-code-square"></i>
+                <div>
+                  <div class="info-label">Primary Language</div>
+                  <div class="info-value">Java &amp; C++</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="about-info-card">
+                <i class="bi bi-briefcase-fill"></i>
+                <div>
+                  <div class="info-label">Status</div>
+                  <div class="info-value">Open to Opportunities</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-stats row g-3 mt-2">
+            <div class="col-4">
+              <div class="stat-card">
+                <div class="stat-number" data-count="3">0</div>
+                <div class="stat-label">Projects</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="stat-card">
+                <div class="stat-number" data-count="7">0</div>
+                <div class="stat-label">Technologies</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="stat-card">
+                <div class="stat-number" data-count="100">0</div>
+                <div class="stat-label">% Dedication</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section-pad section-alt">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical <span class="accent-text">Skills</span></h2>
+      </div>
+      <div class="row g-4 mt-2">
+
+        <div class="col-md-6 col-lg-3" data-reveal data-delay="0">
+          <div class="skill-category-card">
+            <div class="skill-cat-icon"><i class="bi bi-cpu-fill"></i></div>
+            <h4 class="skill-cat-title">Programming</h4>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-item-top"><span>Java</span><span class="skill-pct">85%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-top"><span>C++</span><span class="skill-pct">75%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-reveal data-delay="100">
+          <div class="skill-category-card">
+            <div class="skill-cat-icon"><i class="bi bi-browser-chrome"></i></div>
+            <h4 class="skill-cat-title">Web Dev</h4>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-item-top"><span>HTML &amp; CSS</span><span class="skill-pct">88%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-top"><span>Bootstrap</span><span class="skill-pct">80%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-top"><span>JavaScript</span><span class="skill-pct">70%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-reveal data-delay="200">
+          <div class="skill-category-card">
+            <div class="skill-cat-icon"><i class="bi bi-database-fill"></i></div>
+            <h4 class="skill-cat-title">Database</h4>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-item-top"><span>MySQL</span><span class="skill-pct">78%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-top"><span>JDBC</span><span class="skill-pct">72%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-reveal data-delay="300">
+          <div class="skill-category-card">
+            <div class="skill-cat-icon"><i class="bi bi-tools"></i></div>
+            <h4 class="skill-cat-title">Tools</h4>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-item-top"><span>Git</span><span class="skill-pct">80%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-top"><span>GitHub</span><span class="skill-pct">82%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Tech Pill Tags -->
+      <div class="tech-pills mt-5" data-reveal>
+        <span class="tech-pill"><i class="bi bi-filetype-java"></i> Java</span>
+        <span class="tech-pill"><i class="bi bi-plus-slash-minus"></i> C++</span>
+        <span class="tech-pill"><i class="bi bi-filetype-html"></i> HTML5</span>
+        <span class="tech-pill"><i class="bi bi-filetype-css"></i> CSS3</span>
+        <span class="tech-pill"><i class="bi bi-bootstrap-fill"></i> Bootstrap</span>
+        <span class="tech-pill"><i class="bi bi-filetype-js"></i> JavaScript</span>
+        <span class="tech-pill"><i class="bi bi-database-fill"></i> MySQL</span>
+        <span class="tech-pill"><i class="bi bi-git"></i> Git</span>
+        <span class="tech-pill"><i class="bi bi-github"></i> GitHub</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section-pad">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">Featured <span class="accent-text">Projects</span></h2>
+      </div>
+      <div class="row g-4 mt-2">
+
+        <div class="col-lg-4" data-reveal data-delay="0">
+          <div class="project-card">
+            <div class="project-number">01</div>
+            <div class="project-header">
+              <div class="project-icon"><i class="bi bi-airplane-fill"></i></div>
+              <div class="project-stack">
+                <span>Java</span><span>Swing</span><span>MySQL</span><span>JDBC</span>
+              </div>
+            </div>
+            <h3 class="project-title">TravelSphere</h3>
+            <p class="project-desc">Smart Travel Planner &amp; Destination Explorer. A full-featured Java desktop application with database integration for managing tours, destinations, and user profiles.</p>
+            <ul class="project-features">
+              <li><i class="bi bi-check2"></i> Secure Authentication</li>
+              <li><i class="bi bi-check2"></i> Tour Management System</li>
+              <li><i class="bi bi-check2"></i> Destination Explorer</li>
+              <li><i class="bi bi-check2"></i> Travel History Tracking</li>
+              <li><i class="bi bi-check2"></i> Profile Management</li>
+            </ul>
+            <a href="https://github.com/CodeByHamad/TravelSphere" target="_blank" class="project-link">
+              <i class="bi bi-github"></i> View on GitHub <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-4" data-reveal data-delay="120">
+          <div class="project-card project-featured">
+            <div class="project-number">02</div>
+            <div class="project-header">
+              <div class="project-icon"><i class="bi bi-send-fill"></i></div>
+              <div class="project-stack">
+                <span>C++</span><span>OOP</span><span>File I/O</span>
+              </div>
+            </div>
+            <h3 class="project-title">Flight Management System</h3>
+            <p class="project-desc">A robust C++ airline management system with complete admin controls, ticket booking, revenue analytics, and persistent file-based storage.</p>
+            <ul class="project-features">
+              <li><i class="bi bi-check2"></i> Admin Login System</li>
+              <li><i class="bi bi-check2"></i> Flight Scheduling</li>
+              <li><i class="bi bi-check2"></i> Ticket Booking &amp; Search</li>
+              <li><i class="bi bi-check2"></i> Revenue Reports</li>
+              <li><i class="bi bi-check2"></i> File-Based Storage</li>
+            </ul>
+            <a href="https://github.com/CodeByHamad/Flight-Management-System" target="_blank" class="project-link">
+              <i class="bi bi-github"></i> View on GitHub <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-4" data-reveal data-delay="240">
+          <div class="project-card">
+            <div class="project-number">03</div>
+            <div class="project-header">
+              <div class="project-icon"><i class="bi bi-globe2"></i></div>
+              <div class="project-stack">
+                <span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JS</span>
+              </div>
+            </div>
+            <h3 class="project-title">MZ Travels</h3>
+            <p class="project-desc">A fully responsive travel company website with tour listings, gallery, and contact — built with modern web standards and mobile-first design.</p>
+            <ul class="project-features">
+              <li><i class="bi bi-check2"></i> National &amp; International Tours</li>
+              <li><i class="bi bi-check2"></i> Photo Gallery</li>
+              <li><i class="bi bi-check2"></i> About &amp; Services Pages</li>
+              <li><i class="bi bi-check2"></i> Contact Section</li>
+              <li><i class="bi bi-check2"></i> Fully Responsive</li>
+            </ul>
+            <a href="https://github.com/CodeByHamad/MZ-Travels" target="_blank" class="project-link">
+              <i class="bi bi-github"></i> View on GitHub <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section-pad section-alt">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">What I Offer</span>
+        <h2 class="section-title">My <span class="accent-text">Services</span></h2>
+      </div>
+      <div class="row g-4 mt-2">
+        <div class="col-md-6 col-lg-4" data-reveal data-delay="0">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-filetype-java"></i></div>
+            <h4 class="service-title">Java Development</h4>
+            <p class="service-desc">Desktop applications, OOP solutions, JDBC database integration, and Java Swing GUI projects built with clean, maintainable code.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-reveal data-delay="80">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-plus-slash-minus"></i></div>
+            <h4 class="service-title">C++ Projects</h4>
+            <p class="service-desc">Data structures, algorithms, console-based management systems, and OOP-focused C++ applications with file handling.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-reveal data-delay="160">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-layout-text-window-reverse"></i></div>
+            <h4 class="service-title">Web Development</h4>
+            <p class="service-desc">Responsive, pixel-perfect websites using HTML5, CSS3, Bootstrap 5, and JavaScript — from landing pages to multi-page sites.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-reveal data-delay="240">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-database-fill-gear"></i></div>
+            <h4 class="service-title">Database Projects</h4>
+            <p class="service-desc">MySQL database design, schema modeling, query optimization, and JDBC-connected Java application backends.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-reveal data-delay="320">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-journal-code"></i></div>
+            <h4 class="service-title">Academic Projects</h4>
+            <p class="service-desc">Custom university and college projects in Java, C++, or web — delivered on time with proper documentation and clean code.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-reveal data-delay="400">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-lightning-charge-fill"></i></div>
+            <h4 class="service-title">Fast Delivery</h4>
+            <p class="service-desc">Quick turnaround on projects without compromising quality. Transparent communication and revisions included.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GitHub Section -->
+  <section id="github" class="section-pad">
+    <div class="container">
+      <div class="github-showcase" data-reveal>
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="section-tag">Open Source</span>
+            <h2 class="section-title mt-2">Find Me on <span class="accent-text">GitHub</span></h2>
+            <p class="about-body mt-3">All my projects are open source and available on GitHub. Explore my repositories, check out the code, and feel free to star or fork anything you find useful.</p>
+            <div class="github-stats-row mt-4">
+              <div class="github-stat"><i class="bi bi-folder2-open"></i><strong>3</strong><span>Repositories</span></div>
+              <div class="github-stat"><i class="bi bi-code-slash"></i><strong>3+</strong><span>Languages</span></div>
+              <div class="github-stat"><i class="bi bi-star-fill"></i><strong>Active</strong><span>Developer</span></div>
+            </div>
+            <a href="https://github.com/CodeByHamad" target="_blank" class="btn btn-primary-custom mt-4">
+              <i class="bi bi-github me-2"></i>Visit GitHub Profile
+            </a>
+          </div>
+          <div class="col-lg-6">
+            <div class="github-repos-list">
+              <a href="https://github.com/CodeByHamad/TravelSphere" target="_blank" class="github-repo-item">
+                <div class="repo-icon"><i class="bi bi-airplane-fill"></i></div>
+                <div class="repo-info">
+                  <div class="repo-name">TravelSphere</div>
+                  <div class="repo-lang"><span class="lang-dot java"></span>Java</div>
+                </div>
+                <i class="bi bi-box-arrow-up-right repo-ext"></i>
+              </a>
+              <a href="https://github.com/CodeByHamad/Flight-Management-System" target="_blank" class="github-repo-item">
+                <div class="repo-icon"><i class="bi bi-send-fill"></i></div>
+                <div class="repo-info">
+                  <div class="repo-name">Flight Management System</div>
+                  <div class="repo-lang"><span class="lang-dot cpp"></span>C++</div>
+                </div>
+                <i class="bi bi-box-arrow-up-right repo-ext"></i>
+              </a>
+              <a href="https://github.com/CodeByHamad/MZ-Travels" target="_blank" class="github-repo-item">
+                <div class="repo-icon"><i class="bi bi-globe2"></i></div>
+                <div class="repo-info">
+                  <div class="repo-name">MZ Travels</div>
+                  <div class="repo-lang"><span class="lang-dot html"></span>HTML/CSS/JS</div>
+                </div>
+                <i class="bi bi-box-arrow-up-right repo-ext"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section-pad section-alt">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Let's Talk</span>
+        <h2 class="section-title">Get In <span class="accent-text">Touch</span></h2>
+      </div>
+      <div class="row g-5 mt-2 align-items-start">
+        <div class="col-lg-5" data-reveal>
+          <p class="about-body">Whether you have a project idea, an internship opportunity, or just want to connect — I'd love to hear from you. I typically respond within 24 hours.</p>
+          <div class="contact-links mt-4">
+            <a href="mailto:malikhammad3889@gmail.com" class="contact-link-item">
+              <div class="contact-link-icon"><i class="bi bi-envelope-fill"></i></div>
+              <div>
+                <div class="contact-link-label">Email</div>
+                <div class="contact-link-value">malikhammad3889@gmail.com</div>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/imranhammad-dev/" target="_blank" class="contact-link-item">
+              <div class="contact-link-icon"><i class="bi bi-linkedin"></i></div>
+              <div>
+                <div class="contact-link-label">LinkedIn</div>
+                <div class="contact-link-value">imranhammad-dev</div>
+              </div>
+            </a>
+            <a href="https://github.com/CodeByHamad" target="_blank" class="contact-link-item">
+              <div class="contact-link-icon"><i class="bi bi-github"></i></div>
+              <div>
+                <div class="contact-link-label">GitHub</div>
+                <div class="contact-link-value">CodeByHamad</div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-7" data-reveal data-delay="150">
+          <div class="contact-form-card">
+            <div class="form-group mb-3">
+              <label class="form-label-custom">Your Name</label>
+              <input type="text" id="cf-name" class="form-control-custom" placeholder="e.g. John Smith" />
+            </div>
+            <div class="form-group mb-3">
+              <label class="form-label-custom">Email Address</label>
+              <input type="email" id="cf-email" class="form-control-custom" placeholder="john@example.com" />
+            </div>
+            <div class="form-group mb-4">
+              <label class="form-label-custom">Message</label>
+              <textarea id="cf-message" class="form-control-custom" rows="5" placeholder="Tell me about your project or opportunity..."></textarea>
+            </div>
+            <button id="cf-submit" class="btn btn-primary-custom w-100" onclick="sendMessage()">
+              Send Message <i class="bi bi-send-fill ms-2"></i>
+            </button>
+            <div id="cf-feedback" class="cf-feedback mt-3"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="container">
+      <div class="row g-4 footer-top">
+        <div class="col-lg-4">
+          <div class="footer-brand">&lt;IH /&gt;</div>
+          <p class="footer-about">Computer Science Student &amp; aspiring Software Engineer. Building clean, purposeful software — one project at a time.</p>
+          <div class="footer-socials">
+            <a href="mailto:malikhammad3889@gmail.com"><i class="bi bi-envelope-fill"></i></a>
+            <a href="https://github.com/CodeByHamad" target="_blank"><i class="bi bi-github"></i></a>
+            <a href="https://www.linkedin.com/in/imranhammad-dev/" target="_blank"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2 offset-lg-2">
+          <h6 class="footer-heading">Quick Links</h6>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading">Projects</h6>
+          <ul class="footer-links">
+            <li><a href="https://github.com/CodeByHamad/TravelSphere" target="_blank">TravelSphere</a></li>
+            <li><a href="https://github.com/CodeByHamad/Flight-Management-System" target="_blank">Flight System</a></li>
+            <li><a href="https://github.com/CodeByHamad/MZ-Travels" target="_blank">MZ Travels</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2">
+          <h6 class="footer-heading">Services</h6>
+          <ul class="footer-links">
+            <li><a href="#services">Java Dev</a></li>
+            <li><a href="#services">C++ Projects</a></li>
+            <li><a href="#services">Web Dev</a></li>
+            <li><a href="#services">Database</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Imran Hammad. All rights reserved.</span>
+        <span class="footer-made">Made with <i class="bi bi-heart-fill" style="color:#4f8ef7"></i> &amp; lots of coffee</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" title="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
