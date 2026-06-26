@@ -4,7 +4,7 @@ A modern and responsive personal portfolio website developed to showcase my skil
 
 ## Live Demo
 
-(Add GitHub Pages link here after deployment)
+https://codebyhamad.github.io/My-Portfolio/
 
 ## Features
 
